@@ -1,0 +1,50 @@
+{
+  "appName": "AI Hair Style",
+  "tagline": "",
+  "description": "",
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "companyName": "INCAI",
+  "companyAddress": "",
+  "contactEmail": "ltinc9986@gmail.com",
+  "dataCollected": "",
+  "thirdParties": [
+    "Google AdMob",
+    "AppLovin MAX",
+    "Meta Audience Network",
+    "Firebase Analytics",
+    "Firebase Crashlytics",
+    "Firebase Performance Monitoring"
+  ],
+  "noThirdParties": false,
+  "childrenDirected": false,
+  "hasSubscription": true,
+  "effectiveDate": "",
+  "accentColor": "",
+  "figmaUrl": "",
+  "extraNotes": "",
+  "storeUrl": null,
+  "packageName": "com.fashion.hair.ai.aistyle",
+  "store": "Google Play",
+  "platform": "android",
+  "siteUrl": null,
+  "hosting": null,
+  "generated": {
+    "effectiveDateUsed": "2026-11-30",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.fashion.hair.ai.aistyle"
+  },
+  "images": [
+    { "file": "assets/img/app-icon.png", "source": "design", "screen": "DS-05-brand (img/logo-app-icon.png)" },
+    { "file": "assets/img/screen-home.png", "source": "design", "screen": "S-03-home" },
+    { "file": "assets/img/screen-hair-profile.png", "source": "design", "screen": "S-20-hair-profile--premium" },
+    { "file": "assets/img/screen-library.png", "source": "design", "screen": "S-07-hairstyle-library" },
+    { "file": "assets/img/screen-result.png", "source": "design", "screen": "S-09-result" },
+    { "file": "assets/img/screen-color-studio.png", "source": "design", "screen": "S-10-color-studio" },
+    { "file": "assets/img/screen-create.png", "source": "design", "screen": "S-11-create-hairstyle" },
+    { "file": "assets/img/screen-prompt-results.png", "source": "design", "screen": "S-12-prompt-results" },
+    { "file": "assets/img/screen-my-looks.png", "source": "design", "screen": "S-13-my-looks" },
+    { "file": "assets/img/screen-salon-card.png", "source": "design", "screen": "S-25-salon-card" }
+  ]
+}

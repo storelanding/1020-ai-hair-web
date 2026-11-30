@@ -1,0 +1,4 @@
+# Local / agent files — never deploy or commit
+local.properties
+.code12/
+.DS_Store
