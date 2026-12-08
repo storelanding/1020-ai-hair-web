@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap">
   <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
@@ -36,63 +36,224 @@
     <div class="wrap">
       <span class="kicker">Legal</span>
       <h1>Privacy Policy</h1>
-      <p>Effective date: November 30, 2026</p>
+      <p>Last updated: <time datetime="2026-12-08">8 December 2026</time></p>
     </div>
   </div>
 
   <div class="legal">
     <div class="wrap">
       <article class="doc">
-        <nav class="toc" aria-label="Contents">
+        <p>This Privacy Policy explains how INCAI (“we”, “us”, “our”) collects, uses, shares and protects personal information when you use the AI Hair Style mobile application, its related features and this website (together, the “Services”). Please read it carefully. Whenever an activity depends on your consent, we request that consent on its own, and you are free to change your mind later. Your use of the Services is also governed by our <a href="terms.html">Terms of Use</a>.</p>
+
+        <aside class="policy-summary" aria-labelledby="summary">
+          <strong id="summary">Summary</strong>
+          <ul>
+            <li>We collect only what we need to run AI Hair Style, keep it safe, manage your subscription and improve the experience.</li>
+            <li>Photos and prompts you submit are used to deliver the result you asked for and are deleted automatically within 7 days.</li>
+            <li>Our AI features run on a platform built by our own team.</li>
+            <li>We do not sell your personal information.</li>
+            <li>We never use your personal information, photos, prompts or results to train AI models.</li>
+            <li>You can request access to, correction or deletion of your data at any time by contacting <a href="mailto:ltinc9986@gmail.com">ltinc9986@gmail.com</a>.</li>
+          </ul>
+        </aside>
+
+        <nav class="toc" id="contents" aria-label="Contents">
           <strong>Contents</strong>
           <ol>
-            <li><a href="#intro">Introduction</a></li>
-            <li><a href="#third-parties">Third-party services</a></li>
-            <li><a href="#ads">Advertising</a></li>
-            <li><a href="#subscriptions">Subscriptions</a></li>
-            <li><a href="#children">Children’s privacy</a></li>
-            <li><a href="#security">Storage and security</a></li>
-            <li><a href="#rights">Your rights</a></li>
-            <li><a href="#changes">Changes to this policy</a></li>
-            <li><a href="#contact">Contact us</a></li>
+            <li><a href="#who-we-are">Who We Are</a></li>
+            <li><a href="#information-we-collect">Information We Collect</a></li>
+            <li><a href="#how-we-use-information">How We Use Information and Our Legal Grounds</a></li>
+            <li><a href="#ai-features">How Our AI Features Work</a></li>
+            <li><a href="#your-content">Your Content and Acceptable Use</a></li>
+            <li><a href="#sharing">When We Share Information</a></li>
+            <li><a href="#your-choices">Analytics, Advertising and Your Choices</a></li>
+            <li><a href="#retention">How Long We Keep Information</a></li>
+            <li><a href="#delete-data">Deleting Your Account and Data</a></li>
+            <li><a href="#security">How We Protect Information</a></li>
+            <li><a href="#international-transfers">International Data Transfers</a></li>
+            <li><a href="#children">Children’s Privacy</a></li>
+            <li><a href="#your-rights">Your Privacy Rights</a></li>
+            <li><a href="#third-party-services">Third-Party Services and Links</a></li>
+            <li><a href="#changes">Changes to This Policy</a></li>
+            <li><a href="#contact">Contact Us</a></li>
           </ol>
         </nav>
 
-        <h2 id="intro">1. Introduction</h2>
-        <p>This Privacy Policy explains how INCAI (“we”, “us”) handles information in connection with AI Hair Style (the “App”), a mobile application for Android distributed on Google Play. By using the App, you agree to the practices described in this policy.</p>
+        <section id="who-we-are">
+          <h2>1. Who We Are</h2>
+          <p>INCAI develops and operates AI Hair Style and is the controller responsible for the personal information described in this Policy.</p>
+          <p>Email: <a href="mailto:ltinc9986@gmail.com">ltinc9986@gmail.com</a><br>
+            Website: <a href="index.html">hairfashion-ai.vercel.app</a></p>
+        </section>
 
-        <h2 id="third-parties">2. Third-party services</h2>
-        <p>The App uses the following third-party services. Each service processes information under its own privacy policy:</p>
-        <ul>
-          <li><strong>Google AdMob</strong> — serves ads in the App. <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from apps that use its services</a></li>
-          <li><strong>AppLovin MAX</strong> — ad mediation that selects and serves ads in the App. <a href="https://www.applovin.com/privacy/" rel="noopener">AppLovin Privacy Policy</a></li>
-          <li><strong>Meta Audience Network</strong> — serves ads in the App. <a href="https://www.facebook.com/privacy/policy/" rel="noopener">Meta Privacy Policy</a></li>
-          <li><strong>Firebase Analytics</strong> — helps us understand how the App is used so we can improve it. <a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a></li>
-          <li><strong>Firebase Crashlytics</strong> — crash reporting that helps us find and fix problems in the App. <a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a></li>
-          <li><strong>Firebase Performance Monitoring</strong> — measures App performance, such as start-up time and loading speed. <a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a></li>
-        </ul>
+        <section id="information-we-collect">
+          <h2>2. Information We Collect</h2>
+          <h3>2.1 Information you give us</h3>
+          <ul>
+            <li>Your content: photos and prompts you choose to submit, the options or instructions you select, and the results the Services create for you.</li>
+            <li>Messages: what you send when you contact support, report a problem or give feedback.</li>
+            <li>Choices: your preferences, such as language and privacy settings.</li>
+          </ul>
+          <h3>2.2 Information collected automatically</h3>
+          <ul>
+            <li>Device information: device model, operating system and version, language, time zone and app version.</li>
+            <li>Usage information: features used, screens viewed, actions taken, session times and error or crash reports.</li>
+            <li>Identifiers: your device’s advertising identifier where you allow it, and identifiers set by our measurement partners.</li>
+            <li>Approximate location derived from your IP address, at country or city level. We do not collect precise location.</li>
+          </ul>
+          <h3>2.3 Information from third parties</h3>
+          <ul>
+            <li>Google Play tells us your subscription status, for example, active, renewed or cancelled. We never receive your card details.</li>
+            <li>Advertising and measurement partners may tell us which campaign led to your installation.</li>
+          </ul>
+          <h3>2.4 Device permissions</h3>
+          <p>AI Hair Style asks to use your camera or access the photos you select when a feature needs them. You can change these permissions at any time in your device settings. If you decline, the related feature may be unavailable, and you can continue to use unrelated features.</p>
+        </section>
 
-        <h2 id="ads">3. Advertising</h2>
-        <p>The free version of the App shows ads provided by Google AdMob, AppLovin MAX and Meta Audience Network. These providers may use your device’s advertising identifier (Advertising ID) to show ads that are more relevant to you (personalized ads) and to measure ad performance.</p>
-        <p>You can limit personalized ads at any time. On most Android devices, go to <strong>Settings → Privacy → Ads</strong> (or <strong>Settings → Google → Ads</strong>) and choose to delete or reset your advertising ID. When you opt out, you will still see ads, but they will be less personalized. Where required, the App asks for your consent before personalized ads are shown.</p>
+        <section id="how-we-use-information">
+          <h2>3. How We Use Information and Our Legal Grounds</h2>
+          <p>We use personal information only for the purposes below. Where the EU or UK General Data Protection Regulation (GDPR) applies, each purpose relies on the legal ground shown.</p>
+          <div class="policy-table" role="region" aria-label="Purposes and legal grounds" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">Purpose</th><th scope="col">Information involved</th><th scope="col">Legal ground (GDPR)</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Provide the features you request</th><td>Your content, choices, request records</td><td>Performance of our contract with you</td></tr>
+                <tr><th scope="row">Manage your subscription and Premium access</th><td>Subscription status from Google Play</td><td>Performance of our contract with you</td></tr>
+                <tr><th scope="row">Answer questions and support requests</th><td>Contact details, messages, relevant request records</td><td>Contract or legitimate interest in resolving requests</td></tr>
+                <tr><th scope="row">Keep the Services safe and prevent misuse</th><td>Content checks, reports, device data, security logs</td><td>Legitimate interest in protecting users and the Services, and legal obligations</td></tr>
+                <tr><th scope="row">Fix problems and improve features</th><td>Usage, diagnostic and performance data</td><td>Legitimate interest in a reliable service, and consent where required</td></tr>
+                <tr><th scope="row">Show ads and measure campaigns</th><td>Advertising identifiers, device and usage data, install attribution</td><td>Consent where required. Otherwise, legitimate interest subject to your opt-out.</td></tr>
+                <tr><th scope="row">Meet legal duties and defend legal claims</th><td>Records relevant to the specific matter</td><td>Legal obligations and legitimate interest</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>When we rely on legitimate interests, we weigh them against your rights and freedoms. We still honour any consent or opt-out that the law requires.</p>
+        </section>
 
-        <h2 id="subscriptions">4. Subscriptions</h2>
-        <p>The App offers an optional Premium subscription. Purchases are processed by Google Play; we do not receive or store your payment card details. Your subscription renews automatically unless you cancel it. You can manage or cancel it at any time in the Google Play app under <strong>Profile → Payments &amp; subscriptions → Subscriptions</strong>.</p>
+        <section id="ai-features">
+          <h2>4. How Our AI Features Work</h2>
+          <p>AI Hair Style’s AI features run on a proprietary platform designed and operated by our team. When you use an AI feature, the photos and instructions needed for that request are processed on our secure servers to generate your result. To deliver your results, our platform works with selected technology and infrastructure partners, who may process the content of a request only on our instructions, under confidentiality and data-protection obligations, and only for as long as needed to complete it.</p>
+          <p>To keep the Services safe, requests and results may pass through automated safety checks. Authorised personnel may review flagged content to investigate misuse or respond to reports, with access limited to what that review requires.</p>
+          <p>We and our partners do not use your personal information, photos, prompts or results to train AI models. We process them only to provide the feature you request and for the safety checks above.</p>
+          <p>AI-generated results may carry a label or metadata identifying them as created with AI. Such labels can be lost when a file is edited, converted, screenshotted or processed by other apps. You are responsible for how you share results and for following the rules of the platforms where you post them.</p>
+          <p>Results produced by AI can be imperfect. Review them before relying on or sharing them.</p>
+        </section>
 
-        <h2 id="children">5. Children’s privacy</h2>
-        <p>The App is not directed to children under the age of 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will delete it.</p>
+        <section id="your-content">
+          <h2>5. Your Content and Acceptable Use</h2>
+          <p>When you submit photos or prompts, you confirm that you own them or have permission to use them for the requested feature, including the consent of anyone who appears in a photo. Do not submit content that is unlawful, harmful, sexually explicit involving minors, infringing or that tries to get around our safety measures. We may refuse or block requests, remove content, or limit access to the Services when we reasonably believe these rules are broken. To report content, write to <a href="mailto:ltinc9986@gmail.com">ltinc9986@gmail.com</a>.</p>
+        </section>
 
-        <h2 id="security">6. Storage and security</h2>
-        <p>We take reasonable technical and organizational measures to protect information against loss, misuse and unauthorized access. We keep information only for as long as it is needed for the purposes described in this policy, unless a longer period is required by law. No method of transmission or storage is completely secure, so we cannot guarantee absolute security.</p>
+        <section id="sharing">
+          <h2>6. When We Share Information</h2>
+          <p>We share personal information only as described below and only as needed for each purpose.</p>
+          <ul>
+            <li><strong>Technology and infrastructure partners.</strong> Cloud hosting, storage, content delivery and the technology that powers our features, including our AI platform. They act on our instructions and under contracts that require appropriate protection of your information.</li>
+            <li><strong>Analytics and crash reporting.</strong> Services that help us understand app performance and fix errors.</li>
+            <li><strong>Advertising and measurement partners.</strong> Services that show ads in the app and measure their effectiveness. They may receive advertising identifiers, device information and in-app events. We never share your photos or prompts with advertising partners.</li>
+            <li><strong>Google Play.</strong> Processes payments and lets us keep your Premium access up to date.</li>
+            <li><strong>Professional advisers and authorities.</strong> Lawyers, auditors and insurers under confidentiality duties, and public authorities when the law requires it or when needed to protect rights, safety or property, prevent fraud or respond to valid legal process.</li>
+            <li><strong>Business transfers.</strong> If we are involved in a merger, acquisition or sale of assets, information may transfer to the new owner, who must continue to protect it as described here.</li>
+          </ul>
+          <h3>Services we use</h3>
+          <div class="policy-table" role="region" aria-label="Third-party services" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">Service</th><th scope="col">Purpose</th><th scope="col">Privacy policy</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Google AdMob</th><td>Advertising</td><td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+                <tr><th scope="row">AppLovin MAX</th><td>Ad mediation</td><td><a href="https://www.applovin.com/privacy/">AppLovin Privacy Policy</a></td></tr>
+                <tr><th scope="row">Meta Audience Network</th><td>Advertising</td><td><a href="https://www.facebook.com/privacy/policy">Meta Privacy Policy</a></td></tr>
+                <tr><th scope="row">Firebase Analytics</th><td>App usage analytics</td><td><a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a></td></tr>
+                <tr><th scope="row">Firebase Crashlytics</th><td>Crash reporting</td><td><a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a></td></tr>
+                <tr><th scope="row">Firebase Performance Monitoring</th><td>App performance diagnostics</td><td><a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Some app stores, payment providers and advertising partners act as independent controllers for their own processing. Their privacy policies apply to that processing.</p>
+        </section>
 
-        <h2 id="rights">7. Your rights</h2>
-        <p>You may ask us to access, correct or delete information related to you. You can manage and delete your data from the App’s privacy settings, or send a request to <a href="mailto:ltinc9986@gmail.com">ltinc9986@gmail.com</a>. We will respond within a reasonable time. You can also stop all use of the App at any time by uninstalling it.</p>
+        <section id="your-choices">
+          <h2>7. Analytics, Advertising and Your Choices</h2>
+          <p>AI Hair Style uses software development kits (SDKs) and identifiers to show ads and measure performance. Personalised ads are shown only where you allow them and where the law permits.</p>
+          <ul>
+            <li><strong>Android.</strong> In <strong>Settings → Google → Ads</strong>, reset or delete your advertising ID or opt out of ads personalisation.</li>
+            <li><strong>Email.</strong> Write to <a href="mailto:ltinc9986@gmail.com">ltinc9986@gmail.com</a> to opt out of sharing for targeted advertising.</li>
+          </ul>
+          <p>Once you opt out, we stop future sharing for tailored advertising. You will continue to see generic ads.</p>
+          <p>Analytics and crash reports help us find and fix problems. They are tied to device or app-instance identifiers.</p>
+          <p><strong>This website.</strong> This site is a static information page. It does not set cookies or run tracking scripts. If you email us, we receive your message and contact details.</p>
+        </section>
 
-        <h2 id="changes">8. Changes to this policy</h2>
-        <p>We may update this Privacy Policy from time to time. When we do, we will post the new version on this page and update the effective date above. Continued use of the App after changes means you accept the updated policy.</p>
+        <section id="retention">
+          <h2>8. How Long We Keep Information</h2>
+          <p>We keep personal information only as long as needed for the purposes in Section 3, then delete or anonymise it.</p>
+          <div class="policy-table" role="region" aria-label="Data retention periods" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">Information</th><th scope="col">How long we keep it</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Photos and prompts you submit</th><td>Deleted automatically within 7 days of submission, or sooner when you delete them or ask us to.</td></tr>
+                <tr><th scope="row">Results created for you</th><td>Kept until you delete them. Erased within 30 days after you ask us to delete them, together with any copies our providers hold.</td></tr>
+                <tr><th scope="row">Support messages, safety records and security logs</th><td>Two years after the matter is closed, unless needed longer for a legal claim.</td></tr>
+                <tr><th scope="row">Records of consents and opt-outs</th><td>As long as needed to respect your choices and show compliance.</td></tr>
+                <tr><th scope="row">Backups</th><td>Overwritten through our regular backup cycle and restricted from normal use until then. We reapply deletion requests if we restore a backup.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>You can withdraw consent at any time. This does not affect processing that took place before you withdrew it.</p>
+        </section>
 
-        <h2 id="contact">9. Contact us</h2>
-        <p>If you have any questions about this Privacy Policy, please contact INCAI at <a href="mailto:ltinc9986@gmail.com">ltinc9986@gmail.com</a>.</p>
+        <section id="delete-data">
+          <h2>9. Deleting Your Account and Data</h2>
+          <p>You can ask us to delete your personal information at any time.</p>
+          <ul>
+            <li><strong>In the app.</strong> Open <strong>Settings → Privacy &amp; data → Delete my data</strong> and confirm. This removes photos, looks, prompts and your hair profile from the app on this device and sends a deletion request to our server.</li>
+            <li><strong>By email.</strong> Send a request to <a href="mailto:ltinc9986@gmail.com?subject=Delete%20my%20data">ltinc9986@gmail.com</a> with the subject “Delete my data”. Include any identifier shown in the app so we can find your data.</li>
+          </ul>
+          <p>We confirm and complete deletion without undue delay and in any case within 30 days. If we need longer, we will tell you why. Deletion is permanent and cannot be undone.</p>
+          <p>To stop future subscription charges, cancel in Google Play under <strong>Profile → Payments &amp; subscriptions → Subscriptions</strong>. A data deletion request does not cancel the subscription.</p>
+        </section>
+
+        <section id="security">
+          <h2>10. How We Protect Information</h2>
+          <p>We use technical and organisational measures suited to the nature of the information and the risks involved, including encrypted transmission, access controls on a need-to-know basis, confidentiality commitments, secure storage, monitoring and incident-response procedures. Even so, no transmission or storage method can be guaranteed to be fully secure. Should a personal data incident happen, we will evaluate it promptly and notify the competent authority within 72 hours and affected individuals without undue delay where the law requires.</p>
+        </section>
+
+        <section id="international-transfers">
+          <h2>11. International Data Transfers</h2>
+          <p>We and our service providers may process information in countries other than the one where you live, including the United States, whose data-protection laws may differ from yours. When the law requires it, we protect these transfers with an adequacy decision or appropriate safeguards such as the European Commission’s Standard Contractual Clauses.</p>
+        </section>
+
+        <section id="children">
+          <h2>12. Children’s Privacy</h2>
+          <p>The Services are not directed to children under 16, or a higher minimum age required in your country. We do not knowingly collect personal information from them. If you believe a child has provided personal information to us, contact <a href="mailto:ltinc9986@gmail.com">ltinc9986@gmail.com</a> and we will delete it.</p>
+        </section>
+
+        <section id="your-rights">
+          <h2>13. Your Privacy Rights</h2>
+          <h3>13.1 Everyone</h3>
+          <p>You can contact us at <a href="mailto:ltinc9986@gmail.com">ltinc9986@gmail.com</a> to ask what personal information we hold about you, to correct it or to delete it, wherever you live.</p>
+          <h3>13.2 EEA, UK and Switzerland</h3>
+          <p>Where the GDPR or similar laws apply, you have the right to access your personal data, to correct it, to have it erased, to restrict or object to its processing (including processing based on legitimate interests and direct marketing), to receive it in a portable format, and to withdraw consent at any time. You may also lodge a complaint with your local data protection authority.</p>
+          <h3>13.3 United States</h3>
+          <p>Depending on your state of residence (for example, California under the CCPA as amended by the CPRA), you may have the right to know what personal information we collect, use and disclose, to access, correct and delete it, to obtain a portable copy, to opt out of the sale or sharing of your personal information and of targeted advertising, and to limit the use of sensitive personal information. We do not sell personal information. Some advertising disclosures may count as “sharing” under these laws. See <a href="#your-choices">Section 7</a> to opt out. We will not discriminate against you for exercising your rights. You may use an authorised agent, and we may ask for proof of authorisation.</p>
+          <p><strong>How to exercise your rights.</strong> Email <a href="mailto:ltinc9986@gmail.com">ltinc9986@gmail.com</a>. We may need to verify your identity before acting. We respond within 30 days, or within the shorter period your local law requires. If we cannot fulfil a request, we will explain why.</p>
+        </section>
+
+        <section id="third-party-services">
+          <h2>14. Third-Party Services and Links</h2>
+          <p>AI Hair Style and this website may link to services operated by others, such as Google Play or social networks. Their privacy practices are governed by their own policies, and we are not responsible for them. Please review those policies before providing information to them.</p>
+        </section>
+
+        <section id="changes">
+          <h2>15. Changes to This Policy</h2>
+          <p>We may update this Policy from time to time. When we do, we will change the “Last updated” date above. If a change is significant, we will let you know in the app or on this page before it takes effect. Continuing to use the Services after an update means you accept the updated Policy.</p>
+        </section>
+
+        <section id="contact">
+          <h2>16. Contact Us</h2>
+          <p>For questions, requests or complaints about this Policy or your personal information, contact INCAI at <a href="mailto:ltinc9986@gmail.com">ltinc9986@gmail.com</a>.</p>
+        </section>
+        <p class="policy-back"><a href="#top">Back to top</a></p>
       </article>
     </div>
   </div>
@@ -111,6 +272,7 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="policies.html">Privacy Policy</a></li>
           <li><a href="terms.html">Terms</a></li>
+          <li><a href="#delete-data">Delete your data</a></li>
         </ul>
       </div>
       <div>

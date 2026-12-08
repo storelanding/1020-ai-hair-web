@@ -25,6 +25,5 @@ Add your domain under *Settings → Domains*.
 
 - `app-ads.txt` must be reachable at `https://<your-domain>/app-ads.txt`, and that domain must match the developer
   website declared on Google Play.
-- Privacy Policy URL for the store listing: `https://<your-domain>/policies.html`.
-- Once the domain is known, set `siteUrl` in `site.json` and regenerate to add `sitemap.xml` and the sitemap line in
-  `robots.txt`.
+- Privacy Policy URL for the store listing: `https://hairfashion-ai.vercel.app/policies.html`.
+- Data deletion URL for Google Play Data safety: `https://hairfashion-ai.vercel.app/policies.html#delete-data`.
