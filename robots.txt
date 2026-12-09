@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://hairfashion-ai.vercel.app/sitemap.xml

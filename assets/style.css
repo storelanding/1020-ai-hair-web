@@ -26,6 +26,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html:has(.legal) { scroll-behavior: auto; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
@@ -291,6 +292,23 @@ section { padding: 80px 0; }
 .toc { background: var(--surface-2); border-radius: var(--r-card); padding: 18px 22px; margin-bottom: 28px; }
 .toc ol { margin: 8px 0 0; padding-left: 1.2em; columns: 2; column-gap: 28px; font-size: 15px; }
 @media (max-width: 560px) { .toc ol { columns: 1; } }
+.toc li { break-inside: avoid; }
+.policy-summary {
+  margin: 24px 0;
+  padding: 18px 22px;
+  border-inline-start: 4px solid var(--brand);
+  border-radius: var(--r-card);
+  background: var(--grad-blush);
+}
+.policy-summary ul { margin-bottom: 0; }
+.doc section { padding: 0; margin-top: 44px; scroll-margin-top: 88px; }
+.doc h3 { margin-top: 1.25em; }
+.doc a { text-decoration: underline; text-underline-offset: .15em; }
+.policy-table { margin: 1em 0; overflow-x: auto; }
+.policy-table table { width: 100%; min-width: 32rem; border-collapse: collapse; font-size: 15px; }
+.policy-table th, .policy-table td { padding: .65em .8em; border: 1px solid var(--line); text-align: start; vertical-align: top; }
+.policy-table thead { background: var(--surface-2); }
+.policy-back { margin: 32px 0 0; font-size: 15px; }
 
 /* 404 */
 .notfound { min-height: 70vh; display: grid; place-items: center; text-align: center; background: var(--grad-blush); }

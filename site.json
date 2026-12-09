@@ -2,7 +2,18 @@
   "appName": "AI Hair Style",
   "tagline": "",
   "description": "",
-  "features": [],
+  "features": [
+    "Hair Profile",
+    "Style Library",
+    "AI try-on",
+    "Hair Color Studio",
+    "Create Hairstyle",
+    "Salon Card",
+    "My Looks",
+    "Photo check",
+    "Save and share",
+    "Fit check"
+  ],
   "languages": [
     "en"
   ],
@@ -29,22 +40,20 @@
   "packageName": "com.fashion.hair.ai.aistyle",
   "store": "Google Play",
   "platform": "android",
-  "siteUrl": null,
-  "hosting": null,
+  "siteUrl": "https://hairfashion-ai.vercel.app",
+  "hosting": "vercel",
   "generated": {
-    "effectiveDateUsed": "2026-11-30",
+    "privacyLastUpdated": "2026-12-08",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.fashion.hair.ai.aistyle"
   },
   "images": [
-    { "file": "assets/img/app-icon.png", "source": "design", "screen": "DS-05-brand (img/logo-app-icon.png)" },
-    { "file": "assets/img/screen-home.png", "source": "design", "screen": "S-03-home" },
-    { "file": "assets/img/screen-hair-profile.png", "source": "design", "screen": "S-20-hair-profile--premium" },
-    { "file": "assets/img/screen-library.png", "source": "design", "screen": "S-07-hairstyle-library" },
-    { "file": "assets/img/screen-result.png", "source": "design", "screen": "S-09-result" },
-    { "file": "assets/img/screen-color-studio.png", "source": "design", "screen": "S-10-color-studio" },
-    { "file": "assets/img/screen-create.png", "source": "design", "screen": "S-11-create-hairstyle" },
-    { "file": "assets/img/screen-prompt-results.png", "source": "design", "screen": "S-12-prompt-results" },
-    { "file": "assets/img/screen-my-looks.png", "source": "design", "screen": "S-13-my-looks" },
-    { "file": "assets/img/screen-salon-card.png", "source": "design", "screen": "S-25-salon-card" }
+    { "file": "assets/img/app-icon.png", "source": "pm", "attachment": "9a9f2c92-app-icon.png", "feature": "App icon" },
+    { "file": "assets/img/screen-home.webp", "source": "design", "screen": "S-03-home", "feature": "App overview" },
+    { "file": "assets/img/screen-hair-profile.webp", "source": "design", "screen": "S-20-hair-profile--premium", "feature": "Hair Profile" },
+    { "file": "assets/img/screen-library.webp", "source": "design", "screen": "S-07-hairstyle-library", "feature": "Style Library" },
+    { "file": "assets/img/screen-result.webp", "source": "design", "screen": "S-09-result", "feature": "AI try-on" },
+    { "file": "assets/img/screen-color-studio.webp", "source": "design", "screen": "S-10-color-studio", "feature": "Hair Color Studio" },
+    { "file": "assets/img/screen-create.webp", "source": "design", "screen": "S-11-create-hairstyle", "feature": "Create Hairstyle" },
+    { "file": "assets/img/screen-salon-card.webp", "source": "design", "screen": "S-25-salon-card", "feature": "Salon Card" }
   ]
 }
