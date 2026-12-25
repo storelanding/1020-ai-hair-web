@@ -1,1 +1,2 @@
-# (chưa cấu hình: để file có đúng dòng chú thích này)
+google.com, pub-5965765613398032, DIRECT, f08c47fec0942fa0
+facebook.com, 158062881538703, DIRECT, c3e20eee3f780d68
